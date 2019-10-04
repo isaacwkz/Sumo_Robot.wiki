@@ -35,11 +35,17 @@ Configurations changed:
   
 #### Motor Parameters: (generated from Motor Profiler)
 Pole Pairs: 7
+
 Max Speed: 10'000
+
 Nominal Current: 30A
+
 Nominal DC Voltage: 16.4V
+
 Rs: 0.1R
+
 Ls: 0.013mH
+
 B-emf constant: 0.9V/krpm
 ##### Sensors:
 Quadrature Sensors
