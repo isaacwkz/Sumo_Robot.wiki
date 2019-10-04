@@ -15,7 +15,7 @@ It is affordable and allows the firmware to be heavily customized to any applica
 ### Hardware Used:
 1. Magnetic encoder, [AS5047P](https://ams.com/documents/20143/36005/AS5047P_DS000324_2-00.pdf), to sense the rotor position.
 > A breakout board designed by [my friend](https://github.com/JustinOng/as5047breakout) was used to mount the motor as centered as possible.
-2. [B-G431B-ESC1](https://www.st.com/content/ccc/resource/technical/document/user_manual/group1/86/3f/45/e0/12/18/47/85/DM00564746/files/DM00564746.pdf/jcr:content/translations/en.DM00564746.pdf) purchased from Mouser.
+2. [B-G431B-ESC1](https://www.st.com/content/ccc/resource/technical/document/user_manual/group1/86/3f/45/e0/12/18/47/85/DM00564746/files/DM00564746.pdf/jcr:content/translations/en.DM00564746.pdf)
 3. NeveRest classic 40 gearbox
 4. Turningy D2826/10 1400kv motor.
 
@@ -57,6 +57,6 @@ However, the torque output is very low.
 
 # TODO
 1. Find the specific parameter that controls the torque output of the motor.
-2. Decide between control over UART, CAN bus (UAVCAN) or PWM.
+2. Decide between control over UART, CAN bus ([UAVCAN](https://uavcan.org/Specification/1._Introduction/)) or PWM.
 3. Write the code to output the relative encoder position.
 > this would be useful for autonomous use where the robot may be positioning itself by dead reckoning
