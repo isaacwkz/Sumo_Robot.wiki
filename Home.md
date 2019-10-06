@@ -55,7 +55,9 @@ This should bring you up and running quickly.
 However, tuning is required.
 [Simple explanation of Field Oriented Control Algorithm](https://www.roboteq.com/index.php/applications/100-how-to/359-field-oriented-control-foc-made-ultra-simple)
 Here is a list of video produced by ST Microelectronics:
+
 [Explanation of the implemented algorithm, parameters and API](https://www.youtube.com/watch?v=TOCgtOFq9aw&list=PLnMKNibPkDnFxzg5RExF_MNOxX6wfT95M&index=1)
+
 [Tuning of the algorithm](https://www.youtube.com/watch?v=MiJKAMgdZ3w&list=PLnMKNibPkDnFWRMG4nOz3XDRI5-rsXCr5&index=7)
 
 # TODO
