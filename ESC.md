@@ -57,4 +57,4 @@ Helpful resources:
 - [Tuning of the FOC algorithm](https://www.youtube.com/watch?v=MiJKAMgdZ3w&list=PLnMKNibPkDnFWRMG4nOz3XDRI5-rsXCr5&index=7)
 
 # TODO
-2. Write the code for a [UAVCAN](https://uavcan.org/Specification/1._Introduction/) node.
+1. Write the code for a [UAVCAN](https://uavcan.org/Specification/1._Introduction/) node.
