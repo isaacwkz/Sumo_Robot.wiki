@@ -60,7 +60,4 @@ Helpful resources:
 - [Tuning of the FOC algorithm](https://www.youtube.com/watch?v=MiJKAMgdZ3w&list=PLnMKNibPkDnFWRMG4nOz3XDRI5-rsXCr5&index=7)
 
 # TODO
-1. Find the specific parameter that controls the torque output of the motor.
-2. Decide between control over UART, CAN bus ([UAVCAN](https://uavcan.org/Specification/1._Introduction/)) or PWM.
-3. Write the code to output the relative encoder position.
-> this would be useful for autonomous use where the robot may be positioning itself by dead reckoning
+2. Write the code for a ([UAVCAN](https://uavcan.org/Specification/1._Introduction/)) node.
